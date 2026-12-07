@@ -175,6 +175,34 @@ const projectData = [
     ],
     link: "recruit-crm-case-study.html",
     linkLabel: "PLAY THE INTERACTIVE STORY ↗"
+  },
+  {
+    eyebrow: "PRODUCT & GROWTH REVIEW · AI STUDY APP",
+    title: "ProLearn Case Study",
+    sections: [
+      { label: "THE BIG IDEA", text: "Students don't want an AI doubt solver. They want better marks. Every screen, from the first one to the last solution, should feel like it's taking a student closer to that result." },
+      { label: "THE METHOD", text: "I used ProLearn as a student would and noted where it lost me, backed by my own screenshots. Then I audited @prolearn.app's last 30 Instagram posts and the student creators promoting it." },
+      { label: "WHAT I FOUND", text: "Snap, the app's main feature, worked on my first photo and failed on the next three. After I switched to Commerce, the home screen still showed IIT stories. The Snap button floats at the bottom, under a feedback icon nobody understands yet. On Instagram, 0 of 30 posts show the app solving a real question, yet the only two Hinglish posts got 3.4M and 295K views." },
+      { label: "THE FIXES", text: "Never leave a student at a dead end: offer crop, type or retake when a photo fails. Put Snap one tap away at the top, like Google Lens. Ask for feedback after 2 or 3 answers, not on the home screen." },
+      { label: "GROWTH IDEAS", text: "Talk about results, not the tool. A study buddy with a shared weekly goal instead of rankings. And turn the 3.4M-view Hinglish reel into a weekly series where every episode ends with a snap." },
+      { label: "HOW I'D MEASURE IT", text: "The share of snaps that work on a second try, how fast new users snap their first question (stories vs no stories), and weekly return rate for study-buddy pairs." }
+    ],
+    link: "prolearn-case-study.html",
+    linkLabel: "PLAY THE INTERACTIVE STORY ↗"
+  },
+  {
+    eyebrow: "A/B TEST · PYTHON (PANDAS, SCIPY)",
+    title: "Marketing Campaign A/B Test Analysis",
+    sections: [
+      { label: "THE QUESTION", text: "Did an ad campaign beat a public-service-ad (PSA) control on conversion?" },
+      { label: "THE METHOD", text: "Analysed 588K users in Python (pandas, SciPy), comparing conversion between the ad and PSA groups with a two-proportion z-test and 95% confidence intervals." },
+      { label: "THE RESULT", text: "A 0.77 percentage-point lift: 2.55% conversion for the ad group vs 1.79% for the PSA group (+43%, p < 0.001). That's about 7,700 extra purchases per million users." },
+      { label: "GOING DEEPER", text: "Segmented the results by day, by hour and by ad exposure to see where the lift came from." },
+      { label: "RECOMMENDATION", text: "Continue the campaign, pending ROI data on what it costs to run." },
+      { label: "LIMITATIONS", text: "The groups were split unevenly (96% ad / 4% PSA), and ad exposure wasn't randomised, so the exposure segments show association, not cause." }
+    ],
+    link: "https://colab.research.google.com/drive/1gaZi90Qomo8i6-SFyl5RorlF2Y3ompPe",
+    linkLabel: "OPEN THE COLAB NOTEBOOK ↗"
   }
 ];
 
